@@ -1,0 +1,8 @@
+export declare class CreateCourseDto {
+    id: number;
+    title: string;
+    description: string;
+    instructor: string;
+    category: string;
+    duration: number;
+}
